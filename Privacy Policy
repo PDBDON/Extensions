@@ -1,0 +1,98 @@
+# Privacy Policy for Contentful Opener
+
+**Effective Date:** June 11, 2026
+
+## Overview
+
+Contentful Opener is a Chrome extension designed to help users quickly open and edit Contentful CMS entries associated with the currently viewed webpage.
+
+We respect your privacy. This extension does not collect, transmit, sell, or share personal information.
+
+---
+
+## Information We Collect
+
+Contentful Opener does **not** collect any personal information, browsing history, analytics data, or user activity.
+
+The extension only stores the following information locally within the user's Chrome profile:
+
+- Contentful Space ID
+- Contentful Environment ID
+- Contentful Content Delivery API (CDA) Key
+
+These values are provided directly by the user and are used solely to enable communication with the user's Contentful space.
+
+---
+
+## How Your Information Is Used
+
+The stored configuration is used exclusively to:
+
+1. Identify the user's Contentful space.
+2. Query the Contentful Content Delivery API (CDA).
+3. Locate matching content entries based on the current webpage URL.
+4. Open the corresponding Contentful CMS entry in the browser.
+
+No information is used for advertising, profiling, analytics, or tracking.
+
+---
+
+## Data Storage
+
+Configuration data is stored using Chrome's extension storage APIs.
+
+Data remains within the user's browser environment and is not transmitted to the developer or any third-party service other than Contentful when performing user-initiated content lookups.
+
+---
+
+## Content Delivery API Key
+
+Users are responsible for providing their own Contentful credentials.
+
+This extension is intended to be used with a **Content Delivery API (CDA) key** only.
+
+Users should **not** enter Content Management API (CMA) tokens or other administrative credentials.
+
+---
+
+## Third-Party Services
+
+Contentful Opener communicates directly with Contentful services when performing content lookups.
+
+For information about Contentful's privacy practices, please refer to:
+
+https://www.contentful.com/legal/privacy-at-contentful/privacy-notice/
+
+---
+
+## Data Sharing
+
+Contentful Opener does not:
+
+- Sell user data
+- Share user data
+- Transfer user data to advertisers
+- Use data for marketing purposes
+- Use data for analytics or telemetry
+
+---
+
+## Security
+
+The extension does not operate any servers and does not store user information outside of the user's browser environment.
+
+Users are encouraged to use read-only Content Delivery API keys and follow Contentful security best practices.
+
+---
+
+## Changes to This Policy
+
+This Privacy Policy may be updated from time to time. Any updates will be reflected on this page with a revised effective date.
+
+---
+
+## Contact
+
+Developer: Don B
+
+For questions regarding this Privacy Policy, please contact the developer through the extension's support page or GitHub repository.
